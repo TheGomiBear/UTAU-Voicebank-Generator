@@ -1,3 +1,7 @@
+# WARNING!
+
+This tool didn't use AI for making the UTAU samples or coding. Tho it can generate only English voicebanks at the current moment. I'll add more languages in the future.
+
 # UTAU Voicebank Generator by TheGomiBear v1.0!
 
 Well, have you ever wondered making your character's voicebank for UTAU?
