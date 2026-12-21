@@ -1,5 +1,7 @@
 # UTAU Voicebank Generator by TheGomiBear v1.0!
 
+Well, have you ever wondered making your character's voicebank for UTAU?
+Then this tool is for you!
 Literally an UTAU voicebank generator from one sample without any AI tools.
 
 # Instructions
@@ -26,4 +28,4 @@ py -3.12 voicebank_generator.py
 
 7. Just wait until your voicebank generates.
 
-# Well, I hope you'll like it lol
+# I hope you'll like it lol
